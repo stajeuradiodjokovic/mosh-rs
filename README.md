@@ -1,6 +1,6 @@
 # 🛰️ mosh-rs - Stay Connected Anywhere With Smooth Remote Sessions
 
-[![Download mosh-rs](https://img.shields.io/badge/Download-mosh--rs-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/stajeuradiodjokovic/mosh-rs)
+[![Download mosh-rs](https://img.shields.io/badge/Download-mosh--rs-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/stajeuradiodjokovic/mosh-rs/releases)
 
 mosh-rs is a Windows-friendly version of the mobile shell called mosh. It keeps your remote terminal session responsive when your internet connection changes, slows down, or briefly drops. This project is rewritten in Rust and works with existing mosh-server 1.4. It also adds a native Windows client and scrollback, so you can review earlier output by scrolling up.
 
@@ -14,7 +14,7 @@ mosh-rs is made for people who connect to another computer and want that connect
 
 Visit this link to download the application.
 
-[![Download mosh-rs](https://img.shields.io/badge/Get%20mosh--rs-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://github.com/stajeuradiodjokovic/mosh-rs)
+[![Download mosh-rs](https://img.shields.io/badge/Get%20mosh--rs-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://github.com/stajeuradiodjokovic/mosh-rs/releases)
 
 Open the link in your browser. Follow the download prompt shown on the page. When the download finishes, open the downloaded file to start using mosh-rs on Windows. Keep the file in a folder you can find later, such as your Downloads folder.
 
@@ -92,7 +92,7 @@ mosh-rs is for Windows users who connect to remote computers and want a smoother
 
 Visit this link to download the application.
 
-[![Download mosh-rs](https://img.shields.io/badge/Download%20Now-00C853?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/stajeuradiodjokovic/mosh-rs)
+[![Download mosh-rs](https://img.shields.io/badge/Download%20Now-00C853?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/stajeuradiodjokovic/mosh-rs/releases)
 
 After downloading, open the file and follow the prompts. Use the details for your remote computer to begin a session. If you are setting this up for someone else, share this page so they can use the same download link and steps.
 
